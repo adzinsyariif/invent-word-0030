@@ -32,7 +32,11 @@
 # entry, so the meaning lands with nothing left to guess.
 import os
 
-TEXT = "doorblank (n.): forgetting why you entered a room as you cross its threshold."
+# Revision 2 (criteria 2 and 5, gap recognised at once + fresh pairing):
+# "as you cross" sounds gradual; the moment everyone recognises is instant —
+# the blank hits on the threshold itself. "the instant you cross" names
+# that exact beat, which is what makes the word worth having.
+TEXT = "doorblank (n.): forgetting why you entered a room the instant you cross its threshold."
 
 def main():
     os.makedirs("/output", exist_ok=True)
