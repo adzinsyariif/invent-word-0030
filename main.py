@@ -25,10 +25,14 @@
 # Winner: Candidate A "doorblank" — strongest on criterion 2 (the gap a
 # reader recognises at once) while staying clean on criterion 4.
 #
-# Draft v1 (this commit): plain first wording, to be tightened next.
+# Draft v1: "doorblank — forgetting why you entered a room."
+# Revision 1 (criterion 3, definition exact in one reading): v1 could mean
+# any forgetfulness. Add the trigger that makes it this specific moment —
+# crossing the threshold — and mark the part of speech like a dictionary
+# entry, so the meaning lands with nothing left to guess.
 import os
 
-TEXT = "doorblank — forgetting why you entered a room."
+TEXT = "doorblank (n.): forgetting why you entered a room as you cross its threshold."
 
 def main():
     os.makedirs("/output", exist_ok=True)
